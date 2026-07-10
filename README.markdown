@@ -108,7 +108,7 @@ is:
 ### Usage
 `parseJSON` takes the following options:
 
-* `-z`: Use a NUL byte as delimitor between data structures.
+* `-z`: Используйте NUL-айт в качестве разделителя между структурами данных.
 * `-d [delim]`: Use `delim` as delimitor between data structures.  `printf`-style escapes are accepted (eg. `\0`).
 * `-v`: Verbosely describe what happens during the parsing of the JSON data.
 
